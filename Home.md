@@ -1,6 +1,3 @@
 Welcome to the DELL-latitude-E6540-macOS wiki!
 #### English instructions
-[Create Bootable USB Drive](#)
-
-#### Hướng dẫn sử dụng
-[Tạo USB boot macOS](#)
+[Create Bootable USB Drive](https://github.com/ngdanghau/DELL-latitude-E6540-macOS/wiki/Create-Bootable-USB-Drive)
